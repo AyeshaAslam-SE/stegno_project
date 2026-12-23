@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# IDEs
+.idea/
+.vscode/
+# Local data created by the app and by demos
+*.egg-info/
+/demo_output/
